@@ -4,6 +4,8 @@ De opdracht was om een verassende realtime web applicatie te amken voor onze opd
 ## User story
 
 ### Projectboard
+[Link naar Project Board](https://github.com/users/FouadTaissate/projects/2)
+
 <img width="796" alt="image" src="https://github.com/FouadTaissate/connecting-people-realtime-web-app/assets/112857270/f6cd4a8e-64b6-4059-82c9-d02dbba594c4">
 
 
