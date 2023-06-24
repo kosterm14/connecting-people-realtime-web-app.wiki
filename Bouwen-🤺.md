@@ -119,9 +119,6 @@ De ingezonden tips worden als een grid ingeladen:
 }
 ```
 
-
-
-
 ## Tekenruimte
 
 Voor de tekenruimte heb ik sockets gebruikt zodat meerdere mensen samen op één canvas kunnen tekenen.
