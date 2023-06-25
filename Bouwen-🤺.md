@@ -1,17 +1,26 @@
+* Wensen Opdrachtgever
+* Huidig Design
+* Ontwerp Opdrachtgever
+* Wat moet er veranderen
+* Moeilijkheden
+* Grids
+* Waarom Grids
+* Tipruimte
+
 # Home page
-## Wensen opdrachtgever
+## Wensen Opdrachtgever
 Op 11 Mei tijdens de vorige sprint hadden we een sprint review met de opdrachtgever. In deze sprint review heb ik mijn home page laten zien aan de opdrachtgever. Ze gaf me toen wat feedback daarop.
 
 <img src= "https://github.com/Trisjan/performance-matters-optimized-website/assets/61830362/29f714bc-6018-4910-8fb5-c5b24da9b5b6" width= 400px>
 
 In deze feedback gaf ze aan dat er een nieuw design is voor de home page en ze vroeg me of ik dit ontwerp toe kon passen.
 
-## Huidig design
+## Huidig Design
 Dit is het huidige design van de home page. Ik heb dit gemaakt met het [Figma prototype](https://www.figma.com/proto/BcmZb4clafkTX1UM1GN3F2/Prototype-v3-Visual-Thinking-in-het-HBO?node-id=21-995&starting-point-node-id=21%3A995&scaling=scale-down) van de opdrachtgever als voorbeeld.
 
 <img src= "https://github.com/FouadTaissate/connecting-people-realtime-web-app/assets/61830362/59d59f08-bf87-4624-9aa1-2a71ff0f786c" width= 500px>
 
-## Ontwerp opdrachtgever
+## Ontwerp Opdrachtgever
 Hieronder is het nieuwe ontwerp van de opdrachtgever te zien.
 
 https://xd.adobe.com/view/a241fc42-e501-4a37-b561-4a42e80040aa-f712/
@@ -192,5 +201,3 @@ function draw() {}
     ioServer.emit("newMouse", dataNew);
   });
 ````
-
-## Viewcounter
