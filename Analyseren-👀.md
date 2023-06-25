@@ -3,7 +3,7 @@
 * Taakverdeling
 * Onderzoek
 
-## Opdracht
+## De Opdracht
 De opdracht was om een verassende realtime web applicatie te amken voor onze opdrachtgever die een functie heeft die realtime werkt en waar alle teemleden aan gesleuteld hebben zodat ze de techniek een keer gebruikt hebben. Daarnaast moesten we de website voor de opdrachtgever ook meer compleet maken en er laten uitzien als een echt werkende site die presenteerbaar is.
 
 ### Project Board
@@ -13,37 +13,37 @@ De opdracht was om een verassende realtime web applicatie te amken voor onze opd
 
 ### Taakverdeling
 Home page:
--Marco
+* Marco
 
 Project samen brengen:
--Marco
--Trisjan 
--Ivar
--Tobias
--Robin
--Youssra
+* Marco
+* Trisjan 
+* Ivar
+* Tobias
+* Robin
+* Youssra
 
 Tipruimte:
--Marco
--Fouad
--Trisjan
--Ivar
+* Marco
+* Fouad
+* Trisjan
+* Ivar
 
 Tekenruimte:
--Youssra
+* Youssra
 
 Javascript uitklapbaar stappenplan:
--Tobias
+* Tobias
 
 Viewcounter:
--Robin
+* Robin
 
 ### Onderzoek
 ## Presentatie
-![MicrosoftTeams-image](https://github.com/FouadTaissate/connecting-people-realtime-web-app/assets/112855849/1840cce7-e51e-49ad-be48-7091b652592b)
+<img src= "https://github.com/FouadTaissate/connecting-people-realtime-web-app/assets/112855849/1840cce7-e51e-49ad-be48-7091b652592b" width= 50%>
 
 ## Teamwork
-![MicrosoftTeams-image (1)](https://github.com/FouadTaissate/connecting-people-realtime-web-app/assets/112855849/838a8c1c-2f46-4a20-86cb-95ea966e6126)
+<img src= "https://github.com/FouadTaissate/connecting-people-realtime-web-app/assets/112855849/838a8c1c-2f46-4a20-86cb-95ea966e6126" width= 50%>
 
 ## Teamwork 2
-![IMG_0040](https://github.com/FouadTaissate/connecting-people-realtime-web-app/assets/112855849/6ab12372-6c0b-4c99-bb7f-ceec6804f93a)
+<img src= "https://github.com/FouadTaissate/connecting-people-realtime-web-app/assets/112855849/6ab12372-6c0b-4c99-bb7f-ceec6804f93a" width= 50%>
