@@ -1,11 +1,12 @@
-* Wensen Opdrachtgever
-* Huidig Design
-* Ontwerp Opdrachtgever
-* Wat moet er veranderen
-* Moeilijkheden
-* Grids
-* Waarom Grids
-* Tipruimte
+* [Wensen Opdrachtgever](https://github.com/kosterm14/connecting-people-realtime-web-app/wiki/Bouwen-%F0%9F%A4%BA#wensen-opdrachtgever)
+* [Huidig Design](https://github.com/kosterm14/connecting-people-realtime-web-app/wiki/Bouwen-%F0%9F%A4%BA#huidig-design)
+* [Ontwerp Opdrachtgever](https://github.com/kosterm14/connecting-people-realtime-web-app/wiki/Bouwen-%F0%9F%A4%BA#ontwerp-opdrachtgever)
+* [Wat moet er veranderen](https://github.com/kosterm14/connecting-people-realtime-web-app/wiki/Bouwen-%F0%9F%A4%BA#wat-moet-er-veranderen)
+* [Moeilijkheden](https://github.com/kosterm14/connecting-people-realtime-web-app/wiki/Bouwen-%F0%9F%A4%BA#moeilijkheden)
+* [Grids](https://github.com/kosterm14/connecting-people-realtime-web-app/wiki/Bouwen-%F0%9F%A4%BA#grids)
+* [Waarom Grids](https://github.com/kosterm14/connecting-people-realtime-web-app/wiki/Bouwen-%F0%9F%A4%BA#waarom-grids)
+* [Tipruimte](https://github.com/kosterm14/connecting-people-realtime-web-app/wiki/Bouwen-%F0%9F%A4%BA#tipruimte)
+* [Tekenruimte](https://github.com/kosterm14/connecting-people-realtime-web-app/wiki/Bouwen-%F0%9F%A4%BA#tekenruimte)
 
 # Home page
 ## Wensen Opdrachtgever
