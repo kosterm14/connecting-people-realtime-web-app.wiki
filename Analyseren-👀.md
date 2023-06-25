@@ -1,61 +1,44 @@
+* De Opdracht
+* Project Board
+* Taakverdeling
+* Onderzoek
+
 ## Opdracht
 De opdracht was om een verassende realtime web applicatie te amken voor onze opdrachtgever die een functie heeft die realtime werkt en waar alle teemleden aan gesleuteld hebben zodat ze de techniek een keer gebruikt hebben. Daarnaast moesten we de website voor de opdrachtgever ook meer compleet maken en er laten uitzien als een echt werkende site die presenteerbaar is.
 
-## User story
-
-### Projectboard
+### Project Board
 [Link naar Project Board](https://github.com/users/FouadTaissate/projects/2)
 
 <img width="796" alt="image" src="https://github.com/FouadTaissate/connecting-people-realtime-web-app/assets/112857270/f6cd4a8e-64b6-4059-82c9-d02dbba594c4">
 
+### Taakverdeling
+Home page:
+-Marco
 
-### taakverdeling
-* Home page
+Project samen brengen:
+-Marco
+-Trisjan 
+-Ivar
+-Tobias
+-Robin
+-Youssra
 
-> Marco
+Tipruimte:
+-Marco
+-Fouad
+-Trisjan
+-Ivar
 
-* Project samen brengen
+Tekenruimte:
+-Youssra
 
-> Trisjan 
+Javascript uitklapbaar stappenplan:
+-Tobias
 
-> Marco 
+Viewcounter:
+-Robin
 
-> Ivar
-
-> Tobias
-
-> Robin
-
-> Youssra
-
-
-* Tipruimte
-
-> Fouad
-
-> Trisjan
- 
-> Marco
- 
-> Ivar
-
-
-* Tekenruimte
-
-> youssra
-
-
-* Javascript uitklapbaar stappenplan
-
-> tobias
-
-
-* Viewcounter
-
-> robin
-
-
-### onderzoek
+### Onderzoek
 ## Presentatie
 ![MicrosoftTeams-image](https://github.com/FouadTaissate/connecting-people-realtime-web-app/assets/112855849/1840cce7-e51e-49ad-be48-7091b652592b)
 
