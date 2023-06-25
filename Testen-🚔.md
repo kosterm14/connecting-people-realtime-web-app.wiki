@@ -1,3 +1,7 @@
+* [Performance](https://github.com/kosterm14/connecting-people-realtime-web-app/wiki/Testen-%F0%9F%9A%94#performance)
+* [Accessibility](https://github.com/kosterm14/connecting-people-realtime-web-app/wiki/Testen-%F0%9F%9A%94#accessibility)
+* [Sprint review (01/06)](https://github.com/kosterm14/connecting-people-realtime-web-app/wiki/Testen-%F0%9F%9A%94#sprint-review-0106)
+
 # Lighthouse test
 ## Performance:
 ![Schermopname (83)](https://github.com/FouadTaissate/connecting-people-realtime-web-app/assets/112855854/35f2b608-1517-437b-ae21-ca8f599bc3fe)
